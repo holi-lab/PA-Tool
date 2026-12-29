@@ -1,0 +1,29 @@
+[
+  {
+    "name": "user_id",
+    "description": "The unique identifier for a user in the system",
+    "component_type": "parameter",
+    "context": {
+      "tool_name": "UserManager",
+      "tool_description": "A tool for managing user accounts and authentication"
+    }
+  },
+  {
+    "name": "file_path",
+    "description": "The absolute or relative path to a file on the filesystem",
+    "component_type": "parameter",
+    "context": {
+      "tool_name": "FileManager",
+      "tool_description": "A tool for managing files and directories"
+    }
+  },
+  {
+    "name": "location",
+    "description": "Geographic location specified by city name or coordinates",
+    "component_type": "parameter",
+    "context": {
+      "tool_name": "WeatherAPI",
+      "tool_description": "Retrieves weather information for locations"
+    }
+  }
+]

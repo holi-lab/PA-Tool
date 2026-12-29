@@ -1,0 +1,24 @@
+Generate a {{ component }} name from the description below.
+The name should state the specific function of the {{ component }}.
+Write the name in snake_case.
+
+Description:
+{{ description }}
+
+{% if component == "tool" %}
+Example:
+Description: A tool that manages files and directories on the system.
+Output: file_manager
+
+Generate only the name without additional explanation.
+{% elif component == "parameter" %}
+Example:
+Context:
+Tool: file_manager - A tool for managing files and directories
+Output: file_path
+
+Context:
+Tool: {{ tool_name }} - {{ tool_description }}
+
+Generate only the name without additional explanation.
+{% endif %}

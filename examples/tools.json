@@ -1,0 +1,22 @@
+[
+  {
+    "name": "DietTool",
+    "description": "A tool that simplifies calorie counting, tracks diet, and provides insights from many restaurants and grocery stores"
+  },
+  {
+    "name": "FileManager",
+    "description": "A tool that manages files and directories on the system, allowing users to create, delete, move, and organize files"
+  },
+  {
+    "name": "WeatherAPI",
+    "description": "Retrieves current weather conditions and forecasts for specified locations worldwide"
+  },
+  {
+    "name": "DatabaseConnector",
+    "description": "Establishes connections to various database systems and executes SQL queries"
+  },
+  {
+    "name": "ImageProcessor",
+    "description": "Processes and transforms images with operations like resize, crop, filter, and format conversion"
+  }
+]
